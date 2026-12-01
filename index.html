@@ -184,6 +184,31 @@
     .step p { margin: 0; color: light-dark(#75666e, #a99ba2); font-size: 13px; line-height: 1.7; }
     .status { display: inline-flex; align-items: center; gap: 7px; margin-top: 20px; color: var(--site-primary); font-size: 10px; letter-spacing: .13em; font-weight: 850; text-transform: uppercase; }
     .status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; box-shadow: 0 0 12px currentColor; }
+    /* Статусы этапов Roadmap */
+
+/* Завершённый этап */
+.step.completed .step-num,
+.step.completed .status {
+  color: #817780;
+}
+
+.step.completed {
+  border-color: #302a30;
+}
+
+.step.completed .status::before {
+  box-shadow: none;
+}
+
+/* Будущий этап */
+.step.upcoming .step-num,
+.step.upcoming .status {
+  color: #655b63;
+}
+
+.step.upcoming .status::before {
+  box-shadow: none;
+}
     .faq { border-top: 1px solid light-dark(#d8cbd2, #33252d); }
     .faq-item { border-bottom: 1px solid light-dark(#d8cbd2, #33252d); }
     .faq-question { width: 100%; border: 0; background: transparent; color: inherit; padding: 22px 0; display: flex; justify-content: space-between; align-items: center; text-align: left; cursor: pointer; font-size: 16px; font-weight: 750; }
@@ -266,12 +291,12 @@
           <article class="step">
             <div class="step-num">STAGE 01</div><h3>Python basics</h3>
             <p>Переменные, условия, циклы, функции, списки и логика программ.</p>
-            <div class="status">Изучаю прям ща</div>
+            <div class="status">Основы пройдены))</div>
           </article>
           <article class="step">
             <div class="step-num">STAGE 02</div><h3>Discord bot</h3>
-            <p>Команды, экономика, магазин, инвентарь и удобная структура проекта.</p>
-            <div class="status">Некст цель</div>
+            <p>Команды, экономика, доведение до автоматизма и удобная структура проекта.</p>
+            <div class="status">В процессе right now</div>
           </article>
           <article class="step">
             <div class="step-num">STAGE 03</div><h3>Web projects</h3>
